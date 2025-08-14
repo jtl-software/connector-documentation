@@ -1,5 +1,5 @@
-Book
-====
+Connector Core
+==============
 
 .. toctree::
     :hidden:
@@ -15,4 +15,4 @@ Book
     rpc-protocol
     token-validator
 
-.. include:: /book/map.rst.inc
+.. include:: /connectorCore/map.rst.inc

@@ -11,17 +11,41 @@ JTL-Connector Documentation
     This documentation assumes you have a working knowledge of PHP, composer and git.
     You should be also familiar with object-oriented principles and relational databases.
 
-The book
---------
+Connector Core
+--------------
 
 The developer's guide to leverage the flexibility of JTL-Connector.
 
 .. toctree::
    :hidden:
 
-   book/index
+   connectorCore/index
 
-.. include:: /book/map.rst.inc
+.. include:: /connectorCore/map.rst.inc
+
+Connector & Development
+-------------------------
+
+The developer's guide to leverage the flexibility of JTL-Connector.
+
+.. toctree::
+   :hidden:
+
+   connector_development/index
+
+.. include:: /connector_development/map.rst.inc
+
+FAQ & Errors
+--------------------
+
+A list of the most frequently asked questions regarding the development with JTL-Connector.
+
+.. toctree::
+   :hidden:
+
+   faq_errors/index
+
+.. include:: /faq_errors/map.rst.inc
 
 Connector tutorial
 ------------------
@@ -56,19 +80,6 @@ Upgrading
    upgrading/index
 
 .. include:: /upgrading/map.rst.inc
-
-FAQ (Frequently Asked Questions)
---------------------------------
-
-A list of the most frequently asked questions regarding the development with JTL-Connector.
-
-.. toctree::
-   :hidden:
-
-   faq/index
-
-.. include:: /faq/map.rst.inc
-
 
 Glossary
 --------

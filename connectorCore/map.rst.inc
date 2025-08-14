@@ -1,0 +1,10 @@
+* :doc:`/connectorCore/application`
+* :doc:`/connectorCore/introduction`
+* :doc:`/connectorCore/fundamentals`
+* :doc:`/connectorCore/checksum-loader`
+* :doc:`/connectorCore/configuration`
+* :doc:`/connectorCore/debugging`
+* :doc:`/connectorCore/features-matrix`
+* :doc:`/connectorCore/primary-key-mapper`
+* :doc:`/connectorCore/rpc-protocol`
+* :doc:`/connectorCore/token-validator`

@@ -1,5 +1,5 @@
-Getting started
-===============
+Ggetting started
+================
 
 .. note::
     The full connector implementation of our tutorial is available on `Github <https://github.com/jtl-software/connector-example>`_.
